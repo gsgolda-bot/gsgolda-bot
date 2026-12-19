@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:1E3A5F&height=200&section=header&text=Golda%20Stephe&fontColor=E2E8F0&fontSize=56&fontAlignY=38&desc=VLSI%20%7C%20Software%20%7C%20Cloud%20%7C%20Full%20Stack&descAlignY=62&descSize=17" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101F1C,100:1B4332&height=200&section=header&text=Golda%20Stephe&fontColor=D8F3DC&fontSize=56&fontAlignY=38&desc=VLSI%20%7C%20Software%20%7C%20Cloud%20%7C%20Full%20Stack&descAlignY=62&descSize=17" width="100%" alt="banner"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=44&lines=Hardware+meets+software;Designing+at+the+bit+level;Turning+ideas+into+creative+solutions" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=52B788&center=true&vCenter=true&width=720&height=44&lines=Curious+mind%2C+tinkering+with+grace;From+circuits+to+cloud;Building+creative+solutions" alt="typing"/>
 </p>
 
 ```text
@@ -38,29 +38,29 @@ const golda = {
 ## 02 | technical arsenal
 
 ### VLSI & Hardware
-![Verilog](https://img.shields.io/badge/Verilog_HDL-1E3A5F?style=flat-square)
-![EDA](https://img.shields.io/badge/EDA_Playground-101827?style=flat-square)
-![Icarus](https://img.shields.io/badge/Icarus_Verilog-1E3A5F?style=flat-square)
-![Arduino](https://img.shields.io/badge/Arduino-101827?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog_HDL-1B4332?style=flat-square)
+![EDA](https://img.shields.io/badge/EDA_Playground-101F1C?style=flat-square)
+![Icarus](https://img.shields.io/badge/Icarus_Verilog-1B4332?style=flat-square)
+![Arduino](https://img.shields.io/badge/Arduino-101F1C?style=flat-square)
 
 ### Software Development
-![Java](https://img.shields.io/badge/Java-1E3A5F?style=flat-square)
-![C](https://img.shields.io/badge/C-101827?style=flat-square)
-![C++](https://img.shields.io/badge/C++-1E3A5F?style=flat-square)
-![Python](https://img.shields.io/badge/Python-101827?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-1E3A5F?style=flat-square)
-![DSA](https://img.shields.io/badge/DSA-101827?style=flat-square)
+![Java](https://img.shields.io/badge/Java-1B4332?style=flat-square)
+![C](https://img.shields.io/badge/C-101F1C?style=flat-square)
+![C++](https://img.shields.io/badge/C++-1B4332?style=flat-square)
+![Python](https://img.shields.io/badge/Python-101F1C?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-1B4332?style=flat-square)
+![DSA](https://img.shields.io/badge/DSA-101F1C?style=flat-square)
 
 ### Cloud Computing
-![AWS](https://img.shields.io/badge/AWS-1E3A5F?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-101827?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-1B4332?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-101F1C?style=flat-square)
 
 ### Full Stack Development
-![JavaScript](https://img.shields.io/badge/JavaScript-1E3A5F?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-101827?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-1E3A5F?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-101827?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-1E3A5F?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-1B4332?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-101F1C?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-1B4332?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-101F1C?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-1B4332?style=flat-square)
 
 ## 03 | featured projects
 
@@ -90,7 +90,7 @@ const golda = {
 ```
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gsgolda-bot&style=flat-square&color=1E3A5F" alt="views"/>
+  <img src="https://komarev.com/ghpvc/?username=gsgolda-bot&style=flat-square&color=1B4332" alt="views"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A5F,100:101827&height=90&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B4332,100:101F1C&height=90&section=footer" width="100%" alt="footer"/>
