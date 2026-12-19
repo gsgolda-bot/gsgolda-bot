@@ -49,9 +49,8 @@ const golda = {
 
 ### Full Stack Development
 ![HTML](https://img.shields.io/badge/HTML-7654A3?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-7654A3?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-7654A3?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-302454?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-7654A3?style=flat-square)
 ![MongoDB](https://img.shields.io/badge/MongoDB-302454?style=flat-square)
 
 ## `>_` Featured Projects
