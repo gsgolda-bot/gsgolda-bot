@@ -4,16 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&height=44&lines=Curious+mind%2C+tinkering+with+grace;Hardware+meets+software;Turning+ideas+into+creative+solutions" alt="typing"/>
 </p>
 
-```text
-       O          > hello, world.
-      /|\         > designing circuits,
-      / \         > building software.
-    ________
-   |  __    |     GOLDA.EXE
-   | |__|   |     [####################....] 82%
-   |________|     loading: future engineer
-```
-
 ## 01 | whoami
 
 ```js
