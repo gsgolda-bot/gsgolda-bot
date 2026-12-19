@@ -1,9 +1,10 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=171326&height=12&section=header" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=3000&pause=1000&color=B8A5E3&center=true&vCenter=true&width=850&height=85&lines=Golda+Stephe+G+S" alt="Golda Stephe G S"/>
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=171326&height=85&fontColor=B8A5E3&fontSize=28&fontAlign=50&fontAlignY=55&text=Golda%20Stephe%20G%20S&descSize=0" width="100%" alt="Golda Stephe G S"/>
 
 **VLSI · Software Development · AWS · Full Stack**
 
@@ -29,7 +30,6 @@ const golda = {
     "Full Stack Development"
   ]
 };
-```
 
 ## `>_` Technical Stack
 
