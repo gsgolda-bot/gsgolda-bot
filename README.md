@@ -1,14 +1,11 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=171326&height=12&section=header" width="100%"/>
 
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=171326&height=85&fontColor=B8A5E3&fontSize=28&fontAlign=50&fontAlignY=55&text=Golda%20Stephe%20G%20S&descSize=0" width="100%" alt="Golda Stephe G S"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&duration=3000&pause=1000&color=B8A5E3&center=true&vCenter=true&width=850&height=85&lines=Golda+Stephe+G+S" alt="Golda Stephe G S"/>
 
 **VLSI · Software Development · AWS · Full Stack**
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&duration=3500&pause=1200&color=9B7BC4&center=true&vCenter=true&width=700&height=40&lines=Hardware+meets+software;Turning+ideas+into+creative+solutions" alt="Typing animation"/>
 
 </div>
 
@@ -30,6 +27,7 @@ const golda = {
     "Full Stack Development"
   ]
 };
+```
 
 ## `>_` Technical Stack
 
@@ -66,13 +64,19 @@ const golda = {
 | [Gas Leak Detector](https://github.com/gsgolda-bot/LPG-Gas-Leak-Detector) | Automated gas detection and emergency shut-off |
 | [Task Manager](https://github.com/gsgolda-bot/Task-manager.git) | MERN application with authentication and task tracking |
 
+## `>_` Currently Exploring
+
+- AWS Cloud Computing
+
 ## `>_` Let's Connect
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7654A3?style=for-the-badge&logo=vercel&logoColor=white)](https://golda-stephe-personal-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-302454?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/golda-stephe-g-s-163581381)
+
 <img src="https://komarev.com/ghpvc/?username=gsgolda-bot&style=flat-square&color=302454" alt="Profile views"/>
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=171326&height=12&section=footer" width="100%"/>
